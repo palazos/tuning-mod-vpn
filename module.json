@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "minProductVersion": 23,
   "displayName": "VPN Rooms",
-  "description": "Puts several Winlator devices on the same virtual LAN so their games can find each other. From Rooms you create a room or join one in the list. The host is the hub, chooses the player limit (up to 25), and repeats LAN broadcasts so games can discover matches. Only the room's private network is routed. Hosting needs a connection that other players can reach; Wi-Fi works more often than mobile data.",
+  "description": "Play with friends all across the world, or at home, by enabling LAN play on games that support it. Create a public or private room, or join one.",
   "engineSlot": null,
   "requires": [],
   "conflicts": [],
