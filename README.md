@@ -1,28 +1,17 @@
-# tuning-mod-vpn
+# VPN Rooms
 
-Winlator Tuning **VPN Rooms** module (Modularization Context v1).
+<img src="docs/rooms.gif">
 
-## Dual purpose
+Play with friends all across the world, or at home, by enabling LAN play on games that support it.
 
-1. **Development / sync** — Kotlin, Compose UI, Rust (BoringTun) and resources for VPN Rooms.
-2. **On-demand install** — users install `vpn-module.zip` from GitHub Releases via **Tuning Modules**.
+<img src="docs/rooms-list.png" width="300"> <img src="docs/create-room.png" width="320">
 
-## Installable package (`vpn-module.zip`)
+Just create a room and invite friends over. You can open private rooms to invite your friends, or open public rooms so anyone can hop in and play the game you are playing. Or join a public room of someone playing the same game as you.
 
-```
-module.json
-runtime.jar          # classes.dex + Eclipse Paho MQTT (classes + NLS .properties)
-lib/arm64-v8a/libwinlator_vpn.so
-```
+Players make private or public rooms and start the host on their own device. The connection between devices is encrypted.
 
-`runtime.jar` is loaded with `DexClassLoader` so Paho ResourceBundles resolve from the same archive.
-Broker credentials stay in the product APK (`assets/vpn/`), not in this repo.
+Open Rooms from the library. Create room asks for a nickname, the room name, the game if you want, and how many players (2 to 25). A private room needs the join code you get once it is created. Hidden keeps it off the list. You can also paste a code someone sent you.
 
-Package version stays **0.1.0** unless the product explicitly bumps it.
+Palazos VPN Engine 0.1.2. A player on mobile data can leave a room and join it again, and can also host when a friend on Wi-Fi has a port open. Two phones on mobile data still cannot play together. Wi-Fi is the better choice for hosting. With IPv6, mobile data can join or host on its own.
 
-## Product wiring
-
-- Catalog id: `vpn`
-- UI contribution: `library.toolbar` / `vpn.rooms`
-- Install path: `files/tuning-modules/vpn/`
-- APK only keeps stubs (`vpn-api`, `VpnBridge`, thin `RoomVpnService`)
+You can check which games support LAN here: [List of games with LAN multiplayer](https://www.pcgamingwiki.com/wiki/List_of_games_with_LAN_multiplayer)
